@@ -1,0 +1,28 @@
+body {
+    background-color: #0b0e11;
+    color: #eaecef;
+    font-family: sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+.container {
+    background-color: #1e2329;
+    padding: 30px;
+    border-radius: 15px;
+    display: inline-block;
+    max-width: 400px;
+}
+button {
+    background-color: #f0b90b;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:disabled {
+    background-color: #474d57;
+    cursor: not-allowed;
+}
+
+h1 { color: #f0b90b; }

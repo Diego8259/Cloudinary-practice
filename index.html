@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Practica de Cloudinary | Diego</title>
+         <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+        <h1>Cloudinary Básica</h1>
+        <p>Selecciona una imagen para subirla a la nube</p>
+        
+        <br>
+        <input type="file" id="fileinput" accept="image/*"><br><br>
+        
+        <p id="loading-text" style="display: none; color: orange;"> Subiendo, por favor espera...</p>
+
+        <button id="btn-subir" onclick="subirimg()">Cargar imagen...</button>
+        
+        <br><br>
+        <h3>Resultado:</h3>
+        <img src="" alt="Imagen cargada desde cloudinary" id="imagen" style="max-width: 100%; display: none; border: 2px solid gold;">
+    </div>
+
+    <script src="main.js"></script>
+    </body>
+</html>
